@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Crypto Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Crypto Transaction Simulator</h1>
+
+        <div class="card">
+
+            <h2>Send Transaction</h2>
+
+            <input type="text" id="from" placeholder="Sender">
+
+            <input type="text" id="to" placeholder="Receiver">
+
+            <input type="number" id="amount" placeholder="Amount">
+
+            <button onclick="sendTransaction()">
+                Send
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Wallets</h2>
+
+            <button onclick="loadWallets()">
+                Refresh Wallets
+            </button>
+
+            <pre id="wallets"></pre>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Transactions</h2>
+
+            <button onclick="loadTransactions()">
+                Refresh Transactions
+            </button>
+
+            <pre id="transactions"></pre>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
